@@ -1,0 +1,20 @@
+Christopher Nolan
+salary
+Leonardo DiCaprio
+salary
+Michael Caine
+part-time
+Cillian Murphy
+salary
+Ken Watanabe
+salary
+Tom Berenger
+hourly
+Joseph Gordon-Levitt
+salary
+Tyler Varner
+part-time
+Claire Geare
+part-time
+Marion Cotillard
+salary
